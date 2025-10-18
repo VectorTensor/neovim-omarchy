@@ -1,0 +1,1 @@
+/home/vector_tensor/.config/omarchy/current/theme/neovim.lua
